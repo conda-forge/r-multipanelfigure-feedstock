@@ -3,7 +3,7 @@
 
 package:
   name: r-multipanelfigure
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fbbc190cb7af5ddaefafcedc51fad1c8bb7b97a27c8d812f57b2ebd2ae836538
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
